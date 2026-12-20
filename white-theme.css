@@ -1,0 +1,40 @@
+/* White canvas for the main-site pages, separate from the Field Notes carousel. */
+:root{color-scheme:light;--paper:#fff;--white:#fff;--ink:#152638;--text:#152638;--muted:#445569;--soft:#445569;--bg:#fff;--panel:#fff;--panel2:#f5f7fa;--border:#d7e0e8;--line:#d7e0e8;--line2:#a7b7c5;--accent:#145b79;--teal:#145b79;--teal-dark:#0f4058;--cyan:#145b79;--cyan2:#145b79;--green:#145b79}
+html,body{background:#fff;color:#152638}
+body .site-header,body footer,body .site-footer{background:#fff;color:#152638;border-color:#d7e0e8}
+body .brand,body .brand span,body .nav a,body .footer-links a,body .breadcrumbs a{color:#152638}
+body .nav a:hover,body .nav a[aria-current="page"],body .nav-toggle,body .mobile-nav summary,body .mobile-nav nav,body .site-header .nav{background:#fff;color:#152638;border-color:#a7b7c5}
+body .card,body .page-hero,body .answer,body .hero,body .link-row,body .feature-media,body .media-item{background:#fff;color:#152638;border-color:#d7e0e8}
+body .link-row:hover,body .status-table th{background:#f2f6fa;color:#152638}
+body .card-media,body .natural-media{background:#f5f7fa!important;border-color:#d7e0e8}
+body .badge{background:#edf5fb;color:#144965;border-color:#c2d7e5}
+body .notice,body .badge.warn{background:#fff9ee;color:#68421c;border-color:#d7b477}
+body .notice strong{color:#432d16}
+body .btn:not(.tip-btn):not(.secondary):not(.btn-ghost){background:#145b79;border-color:#145b79;color:#fff}
+body .btn.secondary,body .btn-ghost{background:#fff;color:#152638;border-color:#a7b7c5}
+body .btn.secondary:hover,body .btn-ghost:hover{background:#edf5fb;color:#152638}
+body a:focus-visible,body button:focus-visible,body summary:focus-visible,body input:focus-visible,body select:focus-visible{outline-color:#1d6e94}
+body.portfolio-home,body.portfolio-directory{color-scheme:light;--paper:#fff;--white:#fff;--ink:#152638;--muted:#445569;--soft:#f5f7fa;--border:#d7e0e8;--accent:#145b79;--teal:#145b79;--teal-dark:#0f4058;background:#fff;color:var(--ink)}
+body.portfolio-home .site-header,body.portfolio-directory .site-header{background:#fff;color:var(--ink);border-color:var(--border)}
+body.portfolio-home .portfolio-hero,body.portfolio-home #directory.directory-callout,body.portfolio-home .polymath-book,body.portfolio-home .professional-credentials,body.portfolio-home .home-fitness,body.portfolio-home .partner-invite,body.portfolio-directory .directory-intro{background:#fff;color:var(--ink);border-color:var(--border)}
+body.portfolio-home #directory.directory-callout h2,body.portfolio-home .professional-credentials h2,body.portfolio-home .google-credentials h3{color:var(--ink)}
+body.portfolio-home #directory.directory-callout p:not(.eyebrow),body.portfolio-home .professional-credentials p,body.portfolio-home .home-fitness p,body.portfolio-home .partner-invite p:not(.eyebrow),body.portfolio-home .google-credentials__pause+label{color:var(--muted)}
+body.portfolio-home .hero-copy .eyebrow,body.portfolio-home .hero-portrait figcaption span,body.portfolio-home #directory.directory-callout .eyebrow,body.portfolio-home .journey-date,body.portfolio-home .desktop-nav>a.about-nav-link,body.portfolio-home .mobile-nav a.about-nav-link,body.portfolio-directory .directory-intro h1 em,body.portfolio-directory .eyebrow{color:#145b79}
+body.portfolio-home .brand-symbol,body.portfolio-directory .brand-symbol{background:#fff;color:#145b79;border-color:#a7b7c5}
+body.portfolio-home .nav-action,body.portfolio-home .portfolio-hero .btn-primary,body.portfolio-directory .nav-action{background:#145b79;color:#fff;border-color:#145b79}
+body.portfolio-home .nav-action:hover,body.portfolio-home .portfolio-hero .btn-primary:hover,body.portfolio-directory .nav-action:hover{background:#0f4058;color:#fff;border-color:#0f4058}
+body.portfolio-home .mobile-nav summary,body.portfolio-directory .mobile-nav summary,body.portfolio-directory .mobile-nav nav{background:#fff;color:var(--ink);border-color:var(--border)}
+body.portfolio-home .mobile-nav nav a:hover{background:#edf5fb;color:var(--ink)}
+body.portfolio-home .portfolio-stats,body.portfolio-home .development-status{border-color:var(--border);color:var(--muted)}
+body.portfolio-home .hero-portrait,body.portfolio-home .about-visual{background:#fff}
+body.portfolio-home .area-picture,body.portfolio-home #work .project-media,body.portfolio-home #work .project-media.editorial-cover,body.portfolio-home #ideas .ideas-picture,body.portfolio-home #christmas .christmas-picture{background:#f5f7fa!important}
+body.portfolio-home .concept-visual,body.portfolio-home .app-visual,body.portfolio-home .moment-card,body.portfolio-home .moment-card img{background:#f5f7fa}
+body.portfolio-home .app-visual>span,body.portfolio-home .concept-visual>span{color:#445569}
+body.portfolio-home .moment-label{background:#fff;color:#152638}
+body.portfolio-directory .topic-chip,body.portfolio-directory .filters,body.portfolio-directory .filters input,body.portfolio-directory .filters select,body.portfolio-directory .filters button,body.portfolio-directory .link-group,body.portfolio-directory .entry,body.portfolio-directory .directory-actions button{background:#fff;color:var(--ink);border-color:var(--border)}
+body.portfolio-directory .entry>a{color:var(--ink)}
+body.portfolio-directory .entry p,body.portfolio-directory .entry .unavailable,body.portfolio-directory input::placeholder{color:var(--muted)}
+body.portfolio-directory .entry-status.linked{background:#e8f4ec;color:#185839}
+body.portfolio-directory .entry-status.unlinked{background:#faf0e2;color:#704622}
+body.portfolio-directory .topic-chip[aria-current=true]{background:#145b79;color:#fff;border-color:#145b79}
+body.portfolio-directory .link-group summary span{background:#edf5fb;color:#145b79}
