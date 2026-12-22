@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Equilibrium Engine | Personalised Equilibrium Work Review | Cornelius Aurelius</title>
+<style>
+:root{--ink:#14243b;--muted:#4e6074;--line:#d9e2eb;--blue:#10569e;--accent:#eaf3fc;--green:#1b6554;--shade:#f6f8fb}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:1rem/1.55 system-ui,-apple-system,sans-serif}main{max-width:940px;margin:auto;padding:1rem clamp(1rem,4vw,2.5rem) 4rem}header{border-bottom:1px solid var(--line);padding:1.15rem 0 1.5rem}.brand{font-size:.82rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(2.3rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.06em;margin:.7rem 0}.formula{font-size:clamp(1rem,3vw,1.25rem);font-weight:750;max-width:42rem}.muted,small{color:var(--muted)}p{margin:.45rem 0 1rem}h2{font-size:1.45rem;line-height:1.25;margin:0 0 .75rem}h3{margin:0 0 .8rem;font-size:1.1rem}.card{border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,3vw,1.4rem);margin:1.15rem 0;min-width:0}.intro{background:var(--shade)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.grid>*{min-width:0}label{display:block;font-weight:650;margin:.8rem 0 .35rem}input,select,textarea,button{font:inherit}input[type=text],input[type=number],select,textarea{width:100%;min-width:0;min-height:46px;border:1px solid #52697f;border-radius:.55rem;background:white;color:var(--ink);padding:.6rem .7rem}textarea{min-height:85px;resize:vertical}input[type=checkbox]{width:1.1rem;height:1.1rem;vertical-align:middle;margin-right:.3rem}button{border:1px solid var(--blue);border-radius:.6rem;min-height:46px;padding:.6rem 1rem;color:#fff;background:var(--blue);font-weight:700;cursor:pointer}button.secondary{background:white;color:var(--blue)}button.danger{border-color:#9b2424;color:#9b2424;background:white}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #a14e00;outline-offset:3px}fieldset{border:1px solid var(--line);border-radius:.8rem;padding:.85rem 1rem;min-width:0;margin:0}legend{font-weight:750;color:var(--blue);padding:0 .4rem}.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1rem 0}.metric{background:var(--accent);padding:.9rem;border-radius:.65rem;min-width:0;overflow-wrap:anywhere}.value{display:block;font-size:1.65rem;line-height:1.1;font-weight:800;color:var(--blue)}.outcome{border-left:4px solid var(--green);background:#f0faf6;padding:1rem;border-radius:.35rem}.warning{border-left:4px solid #9b5300;background:#fff4dc;padding:.9rem}.error{color:#8b2020;font-weight:700}.status{min-height:1.6em}.table{width:100%;border-collapse:collapse;font-size:.94rem;table-layout:fixed;overflow-wrap:anywhere}.table th,.table td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.55rem .35rem}.table th:first-child{width:42%}a{color:var(--blue)}details{margin-top:1rem}summary{font-weight:700;cursor:pointer}.foot{font-size:.85rem;color:var(--muted);margin-top:1.3rem}.chip{display:inline-block;border:1px solid var(--line);padding:.2rem .55rem;border-radius:1rem;font-size:.8rem;color:var(--muted);font-weight:650}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.metric-grid{grid-template-columns:1fr 1fr}.actions button{flex:1 1 10rem}.table{font-size:.85rem}.metric .value{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<meta name="description" content="Compare self-reported time, interruptions, rework and useful output, and test one practical change."><link rel="canonical" href="https://corneliusaurelius.com/research-lab/equilibrium-engine/"><meta property="og:title" content="Equilibrium Engine | Personalised Equilibrium Work Review | Cornelius Aurelius"><meta property="og:description" content="Compare self-reported time, interruptions, rework and useful output, and test one practical change."><meta property="og:url" content="https://corneliusaurelius.com/research-lab/equilibrium-engine/"><style>
+.ca-brandbar{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap;padding:.65rem 0;color:#173653;border-bottom:1px solid #dce5ee;margin-bottom:.8rem;font-weight:750;font-size:.86rem;letter-spacing:.03em}.ca-brandbar a{color:#173653}.ca-hero{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1rem,3vw,2.5rem);align-items:center;max-width:none;margin:0 0 1rem;padding:clamp(.6rem,2vw,1.25rem) 0;background:#fff;color:#13263b;text-align:left}.ca-hero-copy{min-width:0}.ca-hero-tag{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:#235b86;text-transform:uppercase;margin:0 0 .35rem}.ca-hero h1{font-size:clamp(2rem,4.5vw,3.55rem)!important;line-height:1.06!important;letter-spacing:-.035em;margin:0 0 .42rem!important;color:#13263b;overflow-wrap:anywhere}.ca-hero h2{font-size:clamp(1.1rem,2vw,1.5rem);line-height:1.2;margin:.22rem 0;color:#1b476e}.ca-hero p.ca-intro{font-size:1rem;line-height:1.46;max-width:62ch;margin:.45rem 0 .8rem;color:#31465c}.ca-action{display:inline-block!important;background:#123d64!important;color:#fff!important;padding:.67rem 1rem;border-radius:.5rem;text-decoration:none;font-weight:750;font-size:.92rem;min-height:44px;text-align:center}.ca-action:focus-visible{outline:3px solid #f2a42d;outline-offset:3px}.ca-art{min-width:0;margin:0;display:flex;justify-content:center;align-items:center;background:#0e2842;border-radius:.9rem;padding:.5rem;box-shadow:0 7px 22px #17375322}.ca-art svg{display:block;width:100%;max-width:440px;height:auto;max-height:240px;overflow:visible}.ca-after{font-size:.9rem;line-height:1.45;color:#374f66;margin:.6rem 0 1.1rem}.ca-after a{color:#07538d}.ca-hero a:hover{text-decoration:underline}.ca-hero .ca-art svg text{font-family:system-ui,sans-serif}
+@media(max-width:650px){.ca-brandbar{font-size:.78rem;padding:.4rem 0;margin-bottom:.4rem}.ca-hero{grid-template-columns:1fr;gap:.65rem;padding:.3rem 0;margin-bottom:.7rem}.ca-hero h1{font-size:clamp(1.8rem,7vw,2.5rem)!important;line-height:1.07!important}.ca-hero h2{font-size:1.04rem}.ca-hero-tag{font-size:.69rem}.ca-hero p.ca-intro{font-size:.94rem;margin:.3rem 0 .55rem}.ca-art{padding:.25rem}.ca-art svg{max-height:144px;width:100%;height:auto}.ca-after{margin:.5rem 0 .8rem;font-size:.86rem}}
+</style></head>
+<body><main>
+<div class="ca-brandbar"><strong>CORNELIUS AURELIUS · RESEARCH LAB</strong><a href="https://corneliusaurelius.com/">Main website</a></div><section class="ca-hero" aria-labelledby="ca-hero-title"><div class="ca-hero-copy"><div class="ca-hero-tag">Cornelius Aurelius · Experimental research</div><h1 id="ca-hero-title">Equilibrium Engine</h1><h2>Find where your time goes</h2><p class="ca-intro">Compare time, interruptions, rework and useful output. Choose one concrete change to test.</p><a class="ca-action" href="#entry">Review your work</a></div><figure class="ca-art"><svg viewBox="0 0 360 180" role="img" aria-label="Compare reported baseline and experiment" xmlns="http://www.w3.org/2000/svg"><rect width="360" height="180" rx="14" fill="#0e2842"/><g fill="#dbeeff"><rect x="24" y="28" width="140" height="115" rx="12"/><rect x="194" y="28" width="140" height="115" rx="12"/></g><g fill="#17638c" font-size="13" font-weight="750" text-anchor="middle"><text x="94" y="47">BASELINE</text><text x="264" y="47">EXPERIMENT</text></g><g><rect x="47" y="56" width="94" height="70" rx="6" fill="#5fa6d7"/><rect x="47" y="105" width="94" height="21" rx="3" fill="#e5a94c"/><rect x="217" y="56" width="94" height="70" rx="6" fill="#62b9ac"/><rect x="217" y="115" width="94" height="11" rx="3" fill="#e5a94c"/></g><text x="179" y="162" fill="#e5f3ff" font-size="13" text-anchor="middle">COMPARE WASTE AND USEFUL OUTPUT</text></svg></figure></section><p class="ca-after"><strong>Energy + Information + Awareness − Wasted Energy = Equilibrium.</strong> A practical reflection framework, not a scientific equation, diagnosis or measure of physical energy.</p>
+<section class="card intro"><span class="chip">One session. One change.</span><h2>Find where your time goes.</h2><p>Record a normal attempt, choose one concrete change, then try again on a comparable task. The Engine measures reported time and costs separately and uses your energy, information and awareness as reflection prompts. It never adds unlike units.</p><button class="secondary" type="button" id="example">Try fictional example</button></section>
+<form id="entry" class="card" novalidate>
+<h2>1. Record your work</h2>
+<div class="grid"><div><label for="task">Task or outcome *</label><input id="task" type="text" maxlength="100" placeholder="Example: edit a product video" required></div><div><label for="unit">Comparable useful outcome unit *</label><input id="unit" type="text" maxlength="60" placeholder="Example: approved 15-second clips" required></div></div>
+<p class="muted">Count completed, usable outcomes rather than tasks started. For the comparison, keep the definition of useful output and task difficulty consistent. Zero is a valid output.</p>
+<div class="grid" id="sessionFields"></div>
+<label for="intervention">One change to test <span class="muted">(optional)</span></label><input id="intervention" type="text" maxlength="160" placeholder="Example: pin the source folder before starting">
+<label><input type="checkbox" id="comparable"> I checked that both sessions used the same output definition and were reasonably comparable.</label>
+<p class="muted">Different conditions make cause-and-effect claims unreliable. Checking this box enables descriptive rate comparisons, not proof of causality.</p>
+<div class="actions"><button type="submit">Calculate my reflection</button><button type="button" class="secondary" id="resetFormBtn">Reset form</button></div>
+<p id="formError" role="alert" class="error"></p>
+</form>
+<section id="results" class="card" aria-labelledby="resultTitle" hidden tabindex="-1">
+<h2 id="resultTitle">2. Review the numbers</h2><div id="summary"></div><div id="compare"></div><div id="next"></div>
+</section>
+<section class="card"><h2>3. Keep your evidence</h2><p>Nothing is automatically stored or sent. Select Save on this device only if you want to keep the current validated reflection in this browser; a shared device may expose it to others. Export produces a JSON file on your device.</p><div class="actions"><button class="secondary" id="save" type="button">Save on this device</button><button class="secondary" id="load" type="button">Load saved reflection</button><button class="secondary" id="export" type="button">Export JSON</button><button class="danger" id="clear" type="button">Delete saved reflection</button></div><p id="storageStatus" class="status muted" role="status" aria-live="polite"></p></section>
+<section class="card"><h2>How it works</h2><p><strong>Energy:</strong> optional self-rating of how you felt after the task. <strong>Information:</strong> optional clarity of the instructions you started with. <strong>Awareness:</strong> optional rating of how well you noticed and responded to interruptions. These are written as separate ratings, never summed.</p><p><strong>Wasted time</strong> = interruption minutes + avoidable rework minutes. Count each minute only once. The remaining minutes are simply time not classified as waste, not confirmed productive time. <strong>Waste share</strong> = wasted minutes ÷ elapsed minutes × 100. <strong>Output rate</strong> = completed usable outcomes ÷ elapsed hours. Spend is separate and optional; no inferred pound savings.</p><p>Use the same output definition and similar conditions to compare sessions. Rates show what happened in your entered sessions; they do not predict savings or establish what caused the difference.</p><p class="foot">Based on Cornelius Aurelius's Personalised Equilibrium framework. Source: owner's stated formula and six-pillar model. Local experimental prototype; no external libraries, analytics or automatic communication. The main-domain link opens only on user click.</p></section>
+</main>
+<script id="engine">
+'use strict';
+const EQ=(()=>{
+ const VERSION=1, STORAGE_KEY='equilibrium-engine-v1';
+ const finite=(v,name,min,max,optional=false)=>{
+  if(v===null||v===undefined||String(v).trim()===''){if(optional)return null;throw Error(name+' is required.');}
+  if(typeof v!=='number'&&typeof v!=='string')throw Error(name+' must be a number.');
+  const n=Number(v);if(!Number.isFinite(n)||n<min||n>max)throw Error(name+' must be between '+min+' and '+max+'.');return n;};
+ const clean=(v,label,max,required=false)=>{
+  if(typeof v!=='string')throw Error(label+' must be text.'); let s=v.trim();
+  if(required&&!s)throw Error(label+' is required.');
+  if(s.length>max)throw Error(label+' is too long.');return s;};
+ const rating=(v,n)=>{const x=finite(v,n,1,5,true);if(x!==null&&!Number.isInteger(x))throw Error(n+' must be a whole number.');return x;};
+ function session(raw,name){
+  const elapsed=finite(raw.elapsed,name+' elapsed minutes',0.01,1440);
+  const interruption=finite(raw.interruption,name+' interruption minutes',0,1440),rework=finite(raw.rework,name+' avoidable rework minutes',0,1440);
+  const wasted=interruption+rework;
+  if(wasted>elapsed+1e-9)throw Error(name+' waste exceeds elapsed time. Count each minute only once.');
+  const completed=finite(raw.completed,name+' useful outcomes',0,1000000),cost=finite(raw.cost,name+' actual spend (£)',0,1000000,true);
+  const kind=raw.kind;if(!['logged','recalled','estimated','fictional'].includes(kind))throw Error(name+' evidence type is required.');
+  const energy=rating(raw.energy,name+' energy'),information=rating(raw.information,name+' information'),awareness=rating(raw.awareness,name+' awareness');
+  return {elapsed,interruption,rework,completed,cost,kind,energy,information,awareness,wasted,remaining:Math.max(0,elapsed-wasted),wasteShare:100*wasted/elapsed,outputRate:60*completed/elapsed};
+ }
+ function intervention(b){
+  if(b.interruption===0&&b.rework===0)return 'No wasted minutes recorded. For the next run, log interruptions and rework as they occur before changing the task.';
+  if(b.interruption>=b.rework)return 'Before your next comparable run, silence non-essential notifications for a single work block and record only real interruption minutes.';
+  return 'Before your next comparable run, write a three-point acceptance checklist and check it before handing off, then record avoidable rework minutes.';
+ }
+ function calculate(raw){
+  const task=clean(raw.task,'Task',100,true),unit=clean(raw.unit,'Useful outcome unit',60,true),change=clean(raw.intervention??'','Intervention',160);
+  if(!raw.baseline)throw Error('Baseline is required.');
+  if(typeof raw.comparable!=='boolean')throw Error('Invalid comparison setting.');
+  const baseline=session(raw.baseline,'Baseline');
+  const experiment=raw.experiment===null||raw.experiment===undefined?null:session(raw.experiment,'Experiment');
+  const comparable=!!experiment&&raw.comparable;
+  let comparison=null;
+  if(comparable){
+   comparison={wastedMinutesDelta:experiment.wasted-baseline.wasted,wasteShareDelta:experiment.wasteShare-baseline.wasteShare,
+   elapsedDelta:experiment.elapsed-baseline.elapsed,outputDelta:experiment.completed-baseline.completed,rateDelta:experiment.outputRate-baseline.outputRate,
+   costDelta:baseline.cost!==null&&experiment.cost!==null?experiment.cost-baseline.cost:null,evidence:[baseline.kind,experiment.kind]};
+  }
+  return {version:VERSION,task,unit,intervention:change,baseline,experiment,comparable,comparison,recommendation:change||intervention(baseline)};
+ }
+ function snapshot(raw){return {version:VERSION,task:raw.task,unit:raw.unit,intervention:raw.intervention??'',comparable:raw.comparable,baseline:raw.baseline,experiment:raw.experiment??null};}
+ function parseSaved(s){let d;try{d=JSON.parse(s)}catch{throw Error('Saved reflection is unreadable.');}if(!d||d.version!==VERSION)throw Error('Saved reflection has an unsupported version.');calculate(d);return snapshot(d);}
+ function save(storage,raw){calculate(raw);storage.setItem(STORAGE_KEY,JSON.stringify(snapshot(raw)));}
+ function load(storage){const text=storage.getItem(STORAGE_KEY);if(text===null)return null;return parseSaved(text);}
+ function clear(storage){storage.removeItem(STORAGE_KEY);}
+ return {calculate,snapshot,parseSaved,save,load,clear,STORAGE_KEY};
+})();
+</script>
+<script id="ui">
+'use strict';
+const $=id=>document.getElementById(id);
+const fields=[['elapsed','Elapsed minutes *','number'],['interruption','Interruption minutes *','number'],['rework','Avoidable rework minutes *','number'],['completed','Completed useful outcomes *','number'],['cost','Actual spend (£)','number'],['kind','Evidence type *','kind'],['energy','Energy after task (1 low − 5 high)','rating'],['information','Starting information clarity (1 low − 5 high)','rating'],['awareness','Awareness of waste (1 low − 5 high)','rating']];
+const kindText={logged:'Timed/logged by me (not independently verified)',recalled:'Recalled/self-reported',estimated:'Estimated/hypothetical',fictional:'Fictional example'};
+function el(tag,s,parent,attrs={}){let x=document.createElement(tag);if(s!==null)x.textContent=s;for(let [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(parent)parent.append(x);return x;}
+for(const [id,name] of [['b','Baseline (normal attempt)'],['e','Experiment (second attempt, optional)']]){
+ const holder=el('fieldset',null,$('sessionFields'));el('legend',name,holder);
+ if(id==='e')el('p','Leave all experiment fields blank until you complete a second attempt.',holder,{class:'muted'});
+ for(const [key,label,type] of fields){
+  const ident=id+'-'+key;el('label',label,holder,{for:ident});
+  if(type==='number'){el('input',null,holder,{id:ident,type:'number',min:key==='elapsed'?'0.01':'0',step:'any',inputmode:'decimal'});}
+  else {const sel=el('select',null,holder,{id:ident});el('option',type==='kind'?'Choose evidence type':'Not rated',sel,{value:''});if(type==='kind')for(const [value,text] of Object.entries(kindText))el('option',text,sel,{value});else for(let i=1;i<=5;i++)el('option',String(i),sel,{value:String(i)});}
+ }
+}
+function readSession(id){return Object.fromEntries(fields.map(([key])=>[key,$(id+'-'+key).value]));}
+function raw(){const e=readSession('e');return {task:$('task').value,unit:$('unit').value,intervention:$('intervention').value,comparable:$('comparable').checked,baseline:readSession('b'),experiment:Object.values(e).every(v=>String(v).trim()==='')?null:e};}
+function resetForm(){HTMLFormElement.prototype.reset.call($('entry'));}
+function fill(d){resetForm();for(const k of ['task','unit','intervention'])$(k).value=d[k]??'';$('comparable').checked=d.comparable===true;for(const [prefix,rec] of [['b',d.baseline],['e',d.experiment]])if(rec)for(const [k] of fields)$(prefix+'-'+k).value=rec[k]??'';invalidate();}
+const fmt=n=>new Intl.NumberFormat('en-GB',{maximumFractionDigits:2}).format(n);
+const signed=n=>(n>0?'+':'')+fmt(n);
+function metric(parent,label,note){const item=el('div',null,parent,{class:'metric'});el('span',note,item,{class:'value'});el('span',label,item);}
+function sessionView(parent,label,s,unit){const wrap=el('div',null,parent,{class:'card'});el('h3',label,wrap);el('p',kindText[s.kind],wrap,{class:'chip'});const grid=el('div',null,wrap,{class:'metric-grid'});metric(grid,'Wasted minutes',fmt(s.wasted));metric(grid,'Waste share',fmt(s.wasteShare)+'%');metric(grid,'Not classified as waste (min)',fmt(s.remaining));metric(grid,'Useful outcomes: '+unit,fmt(s.completed));metric(grid,'Outcomes per hour',fmt(s.outputRate));metric(grid,'Actual spend',s.cost===null?'Not entered':'£'+fmt(s.cost));
+ el('p','Waste breakdown: '+fmt(s.interruption)+' interruption + '+fmt(s.rework)+' avoidable rework minutes, within '+fmt(s.elapsed)+' elapsed minutes.',wrap);
+ el('p',' Energy '+(s.energy??'not rated')+' / 5 · Information '+(s.information??'not rated')+' / 5 · Awareness '+(s.awareness??'not rated')+' / 5. Separate self-ratings, never summed.',wrap,{class:'muted'});
+}
+let current=null;
+function invalidate(){$('results').hidden=true;$('formError').textContent='';current=null;}
+function render(focus=true){
+ try{const r=EQ.calculate(raw());current=r;$('formError').textContent='';$('results').hidden=false;
+ let out=$('summary');out.replaceChildren();el('p',r.task+' · '+r.unit,out);sessionView(out,'Baseline',r.baseline,r.unit);if(r.experiment)sessionView(out,'Experiment',r.experiment,r.unit);
+ if([r.baseline.kind,r.experiment?.kind].includes('fictional'))el('p','Fictional demonstration only. These numbers are not your results.',out,{class:'warning'});
+ else if([r.baseline.kind,r.experiment?.kind].some(x=>x==='estimated'||x==='recalled'))el('p','At least one entry is estimated or recalled; treat all differences as provisional self-report.',out,{class:'warning'});
+ else el('p','Entered logged values are user-reported and not independently verified.',out,{class:'muted'});
+ let cp=$('compare');cp.replaceChildren();el('h3','Baseline versus experiment',cp);
+ if(!r.experiment)el('p','Record a second comparable session after your change to see the difference.',cp);
+ else if(!r.comparable)el('p','Comparison withheld: confirm the same outcome definition and reasonably comparable conditions. Individual session calculations remain visible.',cp,{class:'warning'});
+ else {el('p','Experiment minus baseline. Negative waste is less entered waste; positive output rate is more entered output per hour. No causal or predicted savings claim.',cp);
+ const tbl=el('table',null,cp,{class:'table'});const header=el('tr',null,el('thead',null,tbl));for(const h of ['Measure','Change'])el('th',h,header,{scope:'col'});
+ let body=el('tbody',null,tbl);const c=r.comparison;
+ for(const [n,v] of [['Elapsed minutes',signed(c.elapsedDelta)],['Wasted minutes',signed(c.wastedMinutesDelta)],['Waste share (percentage points)',signed(c.wasteShareDelta)+' pp'],['Useful outcomes',signed(c.outputDelta)],['Outcomes/hour',signed(c.rateDelta)],['Actual spend',c.costDelta===null?'Not comparable':signed(c.costDelta)+' GBP']]){
+ const tr=el('tr',null,body);el('th',n,tr,{scope:'row'});el('td',v,tr);}
+ el('p','Evidence: '+kindText[r.baseline.kind]+' → '+kindText[r.experiment.kind]+'.',cp,{class:'muted'});
+ }
+ const nx=$('next');nx.replaceChildren();el('h3','One concrete intervention',nx);
+ const call=el('div',null,nx,{class:'outcome'});el('p',r.recommendation,call);el('p','For the next repeat, record elapsed time, disjoint waste and the same useful output count. Avoid changing anything else if practical.',call);
+ if(focus)$('results').focus();return r;
+ }catch(err){invalidate();$('formError').textContent=err.message;return null;}
+}
+const demo={task:'Edit a product video (fictional)',unit:'approved short clips',intervention:'Pin the source folder and silence notifications',comparable:true,baseline:{elapsed:60,interruption:12,rework:6,completed:2,cost:4,kind:'fictional',energy:2,information:3,awareness:3},experiment:{elapsed:50,interruption:4,rework:4,completed:2,cost:3,kind:'fictional',energy:3,information:4,awareness:4}};
+$('entry').addEventListener('submit',e=>{e.preventDefault();render();});
+$('entry').addEventListener('input',invalidate);
+$('entry').addEventListener('change',invalidate);
+$('example').addEventListener('click',()=>{fill(demo);render();});
+$('resetFormBtn').addEventListener('click',()=>{resetForm();invalidate();$('storageStatus').textContent='Form reset. Any saved reflection is unchanged; delete it separately if wanted.';});
+function status(s){$('storageStatus').textContent=s;}
+$('save').addEventListener('click',()=>{if(!render(false)){status('Fix the form before saving.');return;}try{EQ.save(window.localStorage,raw());status('Saved one reflection to this device.');}catch{status('Local saving failed; your open form is unchanged. Export JSON instead.');}});
+$('load').addEventListener('click',()=>{try{const d=EQ.load(window.localStorage);if(!d){status('No saved reflection found.');return;}fill(d);render();status('Loaded saved reflection.');}catch{status('Saved reflection could not be read; your open form is unchanged. You can delete the saved reflection.');}});
+$('clear').addEventListener('click',()=>{try{EQ.clear(window.localStorage);status('Saved reflection deleted from this browser. Your open form is unchanged.');}catch{status('Could not delete browser storage; verify in browser settings.');}});
+$('export').addEventListener('click',()=>{const r=render(false);if(!r){status('Fix the form before exporting.');return;}let url;try{url=URL.createObjectURL(new Blob([JSON.stringify({input:EQ.snapshot(raw()),reflection:r},null,2)],{type:'application/json'}));const a=el('a','',document.body,{href:url,download:'equilibrium-reflection.json'});a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status('JSON export requested; check your downloads.');}catch{if(url)URL.revokeObjectURL(url);status('Export failed; your form is unchanged.');}});
+</script>
+<p style="padding:1rem;text-align:center;margin:0;background:#f1f5f9"><a href="../" style="color:#07538d;font-weight:700">Explore the Research &amp; Invention Lab</a></p></body></html>
